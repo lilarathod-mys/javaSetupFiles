@@ -1,6 +1,6 @@
 ﻿# Java Training Environment Setup Files
 
-Portable Java/web development setup files for training. This repo contains zipped folders from `D:\project\softwares` (excluding `TortoiseGit` and installers).
+Portable Java/web development setup files for training (plus AnyDesk for remote support). This repo contains zipped folders from `D:\project\softwares` (excluding `TortoiseGit` and installers).
 
 ## What's included
 
@@ -13,6 +13,7 @@ Portable Java/web development setup files for training. This repo contains zippe
 | `zips/PortableGit.zip` | Portable Git | Add `cmd` folder to `PATH` |
 | `zips/Python314.zip` | Python 3.14 (portable folder) | Run `python.exe` directly / add to `PATH` |
 | `zips/mysql-db.zip` | Portable MySQL 8.0.40 + scripts | Clean package (no `data/`); requires init + path updates (see below) |
+| `zips/AnyDesk.zip` | AnyDesk remote desktop (portable) | Run `AnyDesk.exe`; no installation required |
 
 > Not included: `TortoiseGit` (requires installer/shell-extension registration) and `_installers/`.
 
@@ -77,6 +78,10 @@ Portable Java/web development setup files for training. This repo contains zippe
      - Workspace location
      - Installed JRE (`JAVA_HOME` / JDK 21)
      - Tomcat runtime (`apache-tomcat-11.0.29`)
+
+   **AnyDesk (remote support)**
+   - Run: `D:\project\softwares\AnyDesk\AnyDesk.exe`
+   - Portable - no installation required.
 
 ## MySQL portable setup (`mysql-db.zip`)
 

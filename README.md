@@ -64,14 +64,6 @@ Portable Java/web development setup files for training (plus AnyDesk for remote 
      git --version
      ```
 
-   **Python 3.14**
-   - Add to `PATH`: `D:\project\softwares\Python314`
-   - (Optional) also add: `D:\project\softwares\Python314\Scripts`
-   - Verify:
-     ```cmd
-     python --version
-     ```
-
    **Eclipse**
    - Run: `D:\project\softwares\eclipse\eclipse.exe`
    - On a new machine, reconfigure if prompted:

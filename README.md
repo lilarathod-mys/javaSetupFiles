@@ -11,7 +11,6 @@ Portable Java/web development setup files for training (plus AnyDesk for remote 
 | `zips/apache-tomcat-11.0.29.zip` | Tomcat 11.0.29 (portable) | Needs `JAVA_HOME` |
 | `zips/eclipse.zip` | Eclipse IDE folder | May need to re-point JDK/Tomcat/workspace on a new machine |
 | `zips/PortableGit.zip` | Portable Git | Add `cmd` folder to `PATH` |
-| `zips/Python314.zip` | Python 3.14 (portable folder) | Run `python.exe` directly / add to `PATH` |
 | `zips/mysql-db.zip` | Portable MySQL 8.0.40 + scripts | Clean package (no `data/`); requires init + path updates (see below) |
 | `zips/AnyDesk.zip` | AnyDesk remote desktop (portable) | Run `AnyDesk.exe`; no installation required |
 

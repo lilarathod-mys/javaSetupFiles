@@ -1,6 +1,6 @@
 ﻿# Java Training Environment Setup Files
 
-Portable Java/web development setup files for training (plus AnyDesk for remote support). This repo contains zipped folders from `D:\project\softwares` (excluding `TortoiseGit` and installers).
+Portable Java/web development setup files for training (plus AnyDesk for remote support).
 
 ## What's included
 

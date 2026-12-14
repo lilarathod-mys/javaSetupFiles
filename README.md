@@ -118,6 +118,5 @@ mysql -u root -p
 
 ## Notes / prerequisites
 - These are Windows x64 portable folders (no MSI install for most tools).
-- A target machine may need the **Microsoft Visual C++ Redistributable** for MySQL/Python.
+- A target machine may need the **Microsoft Visual C++ Redistributable** for MySQL.
 - Eclipse/Tomcat/Maven may still require local path reconfiguration on a different machine.
-- TortoiseGit is intentionally not included because it needs a proper Windows installer to register shell extensions.
